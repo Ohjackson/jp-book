@@ -16,6 +16,7 @@ import io
 import json
 import re
 import sys
+import unicodedata
 import urllib.request
 import zipfile
 from pathlib import Path
@@ -107,6 +108,55 @@ def read_original(path: Path) -> tuple[dict, list]:
 
 HEADING = re.compile(r"［＃「(.+?)」は[大中小]見出し］")
 NOTE = re.compile(r"［＃[^］]*］")
+# 외자 주기: ※［＃「にんべん＋參」、第4水準2-1-79］ / ※［＃アステリズム、1-12-94］ / ※［＃「…」、U+4E98、…］
+GAIJI = re.compile(r"※［＃([^］]*?)］")
+GAIJI_JIS = re.compile(r"(?:第[34]水準)?([12])-(\d{1,2})-(\d{1,2})")
+GAIJI_UCS = re.compile(r"U\+([0-9A-Fa-f]{4,6})")
+GAIJI_NAMES = {"感嘆符三つ": "！！！"}
+# 숫자만 있는 줄 (見出し 주기 없이 장 번호만 둔 작품)
+BARE_NUMBER = re.compile(r"[一二三四五六七八九十]+")
+# 〔〕 안의 악센트 분해 표기: le`ve → lève, VALE'RY → VALÉRY
+ACCENT = re.compile(r"([A-Za-z])([`'^:~])")
+ACCENT_MARKS = {"`": "\u0300", "'": "\u0301", "^": "\u0302", ":": "\u0308", "~": "\u0303"}
+
+
+def gaiji_char(match: re.Match) -> str:
+    """외자 주기를 실제 글자로 바꾼다 (JIS X 0213 면-구-점 또는 U+XXXX). 바꿀 수 없으면 지운다."""
+    note = match.group(1)
+    ucs = GAIJI_UCS.search(note)
+    if ucs:
+        return chr(int(ucs.group(1), 16))
+    jis = GAIJI_JIS.search(note)
+    if jis:
+        men, ku, ten = (int(g) for g in jis.groups())
+        code = bytes([ku + 0xA0, ten + 0xA0])
+        try:
+            return (code if men == 1 else b"\x8f" + code).decode("euc_jis_2004")
+        except UnicodeDecodeError:
+            return ""
+    for name, char in GAIJI_NAMES.items():
+        if note.startswith(name):
+            return char
+    return ""
+
+
+def accent_text(match: re.Match) -> str:
+    def combine(m: re.Match) -> str:
+        if m.group(1) in "aeiouyAEIOUYnN":
+            return unicodedata.normalize("NFC", m.group(1) + ACCENT_MARKS[m.group(2)])
+        return m.group(0)
+    return ACCENT.sub(combine, match.group(1))
+
+
+def aozora_sentences(paragraph: str) -> list:
+    """문장으로 나누고, 따옴표가 여러 줄에 걸쳐 「」」나 「！」만 남은 조각은 앞 문장에 붙인다."""
+    result = []
+    for sentence in split_sentences(paragraph):
+        if result and not sentence.strip("」』）)。！？!?…―"):
+            result[-1] += sentence
+        else:
+            result.append(sentence)
+    return [{"text": s} for s in result]
 
 
 def aozora_chapters(text: str, title: str) -> list:
@@ -120,17 +170,27 @@ def aozora_chapters(text: str, title: str) -> list:
             break
     chapters = []
     chapter = {"title": title, "paragraphs": []}
+    from_heading = False  # 지금 장 제목이 見出し에서 왔는지 (본문 없이 見出し가 이어지면 제목을 합친다)
     pending = ""  # 「、」로 끝난 줄은 다음 줄과 한 문단으로 잇는다 (원문 줄바꿈이 문장 중간에 있는 작품)
     for raw in lines:
         heading = HEADING.search(raw)
-        body = raw.replace("※", "")
+        body = GAIJI.sub(gaiji_char, raw)
+        body = body.replace("※", "")
         body = NOTE.sub("", body)
         body = re.sub(r"《[^》]*》", "", body).replace("｜", "")
+        body = re.sub(r"〔([^〕]*)〕", accent_text, body)
         body = body.strip().strip("　")
-        if heading:
+        heading_title = heading.group(1) if heading else None
+        if not heading_title and not pending and raw[:1] in "　 " and BARE_NUMBER.fullmatch(body):
+            heading_title = body
+        if heading_title:
+            heading_title = GAIJI.sub(gaiji_char, heading_title)
             if chapter["paragraphs"]:
                 chapters.append(chapter)
-            chapter = {"title": heading.group(1), "paragraphs": []}
+            elif from_heading:
+                heading_title = f"{chapter['title']}　{heading_title}"
+            chapter = {"title": heading_title, "paragraphs": []}
+            from_heading = True
             continue
         if not body:
             continue
@@ -139,11 +199,11 @@ def aozora_chapters(text: str, title: str) -> list:
             pending = body
             continue
         pending = ""
-        sentences = [{"text": s} for s in split_sentences(body)]
+        sentences = aozora_sentences(body)
         if sentences:
             chapter["paragraphs"].append({"sentences": sentences})
     if pending:
-        chapter["paragraphs"].append({"sentences": [{"text": s} for s in split_sentences(pending)]})
+        chapter["paragraphs"].append({"sentences": aozora_sentences(pending)})
     if chapter["paragraphs"]:
         chapters.append(chapter)
     return chapters
