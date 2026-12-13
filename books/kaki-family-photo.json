@@ -1,0 +1,90 @@
+{
+ "formatVersion": 2,
+ "language": "ja",
+ "id": "kaki-family-photo",
+ "title": "家族の写真",
+ "subtitle": "가족사진",
+ "author": "카키",
+ "level": "초급 · N5",
+ "summary": "하루토가 책상 위 가족사진을 보며 가족을 소개한다. 가족 호칭, 나이, 직업, 〜が好きです 같은 기본 문형.",
+ "chapters": [
+  {
+   "title": "家族の写真",
+   "paragraphs": [
+    {
+     "sentences": [
+      {
+       "text": "これは、わたしの家族の写真です。",
+       "translation": "이것은 우리 가족의 사진입니다."
+      },
+      {
+       "text": "わたしの名前ははるとです。",
+       "translation": "제 이름은 하루토입니다."
+      },
+      {
+       "text": "家族は五人です。",
+       "translation": "가족은 다섯 명입니다."
+      }
+     ]
+    },
+    {
+     "sentences": [
+      {
+       "text": "父は会社員です。",
+       "translation": "아버지는 회사원입니다."
+      },
+      {
+       "text": "毎日、車で会社に行きます。",
+       "translation": "매일 차로 회사에 갑니다."
+      },
+      {
+       "text": "母は小学校の先生です。",
+       "translation": "어머니는 초등학교 선생님입니다."
+      },
+      {
+       "text": "母の料理はとてもおいしいです。",
+       "translation": "어머니의 요리는 아주 맛있습니다."
+      }
+     ]
+    },
+    {
+     "sentences": [
+      {
+       "text": "兄は二十歳です。",
+       "translation": "형은 스무 살입니다."
+      },
+      {
+       "text": "東京の大学で勉強しています。",
+       "translation": "도쿄의 대학에서 공부하고 있습니다."
+      },
+      {
+       "text": "妹は八歳です。",
+       "translation": "여동생은 여덟 살입니다."
+      },
+      {
+       "text": "妹は絵をかくのが好きです。",
+       "translation": "여동생은 그림 그리는 것을 좋아합니다."
+      }
+     ]
+    },
+    {
+     "sentences": [
+      {
+       "text": "写真の右に、白い犬がいます。",
+       "translation": "사진 오른쪽에 하얀 개가 있습니다."
+      },
+      {
+       "text": "名前はシロです。",
+       "translation": "이름은 시로입니다."
+      },
+      {
+       "text": "シロも、わたしたちの家族です。",
+       "translation": "시로도 우리 가족입니다."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "glossary": []
+}

@@ -1,0 +1,90 @@
+{
+ "formatVersion": 2,
+ "language": "ja",
+ "id": "kaki-morning",
+ "title": "わたしの朝",
+ "subtitle": "나의 아침",
+ "author": "카키",
+ "level": "초급 · N5",
+ "summary": "대학생 미나의 평범한 아침. 시간, 하루 일과, 동사 ます형만으로 읽을 수 있는 가장 쉬운 이야기.",
+ "chapters": [
+  {
+   "title": "わたしの朝",
+   "paragraphs": [
+    {
+     "sentences": [
+      {
+       "text": "わたしはミナです。",
+       "translation": "저는 미나입니다."
+      },
+      {
+       "text": "大学生です。",
+       "translation": "대학생입니다."
+      },
+      {
+       "text": "毎朝、六時半に起きます。",
+       "translation": "매일 아침 6시 반에 일어납니다."
+      }
+     ]
+    },
+    {
+     "sentences": [
+      {
+       "text": "まず、窓を開けます。",
+       "translation": "먼저 창문을 엽니다."
+      },
+      {
+       "text": "それから、顔を洗います。",
+       "translation": "그리고 세수를 합니다."
+      },
+      {
+       "text": "朝ご飯はパンと牛乳です。",
+       "translation": "아침밥은 빵과 우유입니다."
+      },
+      {
+       "text": "ときどき、くだものも食べます。",
+       "translation": "가끔 과일도 먹습니다."
+      }
+     ]
+    },
+    {
+     "sentences": [
+      {
+       "text": "七時半に家を出ます。",
+       "translation": "7시 반에 집을 나섭니다."
+      },
+      {
+       "text": "駅まで歩いて十分です。",
+       "translation": "역까지 걸어서 10분입니다."
+      },
+      {
+       "text": "電車の中で、音楽を聞きます。",
+       "translation": "전철 안에서 음악을 듣습니다."
+      }
+     ]
+    },
+    {
+     "sentences": [
+      {
+       "text": "大学には八時半に着きます。",
+       "translation": "대학에는 8시 반에 도착합니다."
+      },
+      {
+       "text": "一時間目は日本語のクラスです。",
+       "translation": "1교시는 일본어 수업입니다."
+      },
+      {
+       "text": "先生はとても親切です。",
+       "translation": "선생님은 아주 친절합니다."
+      },
+      {
+       "text": "わたしは朝がいちばん好きです。",
+       "translation": "저는 아침이 제일 좋습니다."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "glossary": []
+}

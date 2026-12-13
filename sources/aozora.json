@@ -30,6 +30,176 @@
   "summary": "지옥에 떨어진 도둑 간다타에게 부처님이 거미줄 한 가닥을 내려 준다. 아주 짧은 단편이라 처음 읽는 문학으로 좋다."
  },
  {
+  "id": "aozora-yodakanohoshi",
+  "card": "https://www.aozora.gr.jp/cards/000081/card473.html",
+  "title": "よだかの星",
+  "subtitle": "쏙독새의 별",
+  "author": "宮沢賢治",
+  "level": "intermediate",
+  "jlpt": "N3",
+  "summary": "생김새가 못났다는 이유로 다른 새들에게 따돌림받는 쏙독새 요다카는 매에게 이름까지 바꾸라는 협박을 받는다. 자기가 살아갈 길을 고민하며 하늘을 향해 날아오르는 동화."
+ },
+ {
+  "id": "aozora-serohikinogoshu",
+  "card": "https://www.aozora.gr.jp/cards/000081/card470.html",
+  "title": "セロ弾きのゴーシュ",
+  "subtitle": "첼로 켜는 고슈",
+  "author": "宮沢賢治",
+  "level": "intermediate",
+  "jlpt": "N3",
+  "summary": "마을 악단에서 첼로를 맡은 고슈는 연주가 서툴러 늘 악장에게 꾸중을 듣는다. 밤마다 집에 찾아오는 고양이, 뻐꾸기, 너구리, 들쥐와 함께 연습하는 이야기."
+ },
+ {
+  "id": "aozora-donguritoyamaneko",
+  "card": "https://www.aozora.gr.jp/cards/000081/card43752.html",
+  "title": "どんぐりと山猫",
+  "subtitle": "도토리와 산고양이",
+  "author": "宮沢賢治",
+  "level": "intermediate",
+  "jlpt": "N3",
+  "summary": "어느 토요일, 소년 이치로에게 산고양이가 보낸 이상한 엽서가 도착한다. 도토리들의 다툼을 재판하는 자리에 불려 가 숲으로 들어가는 동화."
+ },
+ {
+  "id": "aozora-yukiwatari",
+  "card": "https://www.aozora.gr.jp/cards/000081/card45679.html",
+  "title": "雪渡り",
+  "subtitle": "눈 건너기",
+  "author": "宮沢賢治",
+  "level": "intermediate",
+  "jlpt": "N3",
+  "summary": "눈이 단단히 얼어붙은 날, 시로와 간코 남매는 눈 들판에서 아기 여우 곤자부로를 만난다. 여우들의 환등회에 초대받은 남매의 이야기로, 노래하듯 반복되는 말이 많다."
+ },
+ {
+  "id": "aozora-yamanashi",
+  "card": "https://www.aozora.gr.jp/cards/000081/card46605.html",
+  "title": "やまなし",
+  "subtitle": "야마나시",
+  "author": "宮沢賢治",
+  "level": "intermediate",
+  "jlpt": "N3",
+  "summary": "골짜기 시냇물 바닥에 사는 아기 게 형제가 보고 듣는 5월과 12월의 풍경을 그린 짧은 동화. 「クラムボン」처럼 독특한 소리 표현이 많다."
+ },
+ {
+  "id": "aozora-ojiisannoranpu",
+  "card": "https://www.aozora.gr.jp/cards/000121/card635.html",
+  "title": "おじいさんのランプ",
+  "subtitle": "할아버지의 램프",
+  "author": "新美南吉",
+  "level": "intermediate",
+  "jlpt": "N3",
+  "summary": "광에서 낡은 램프를 찾아낸 손자에게 할아버지가 젊은 시절 이야기를 들려준다. 마을에 처음 램프 불빛을 가져온 소년 미노스케가 새 시대를 맞는 이야기."
+ },
+ {
+  "id": "aozora-hananokimura",
+  "card": "https://www.aozora.gr.jp/cards/000121/card630.html",
+  "title": "花のき村と盗人たち",
+  "subtitle": "꽃나무 마을과 도둑들",
+  "author": "新美南吉",
+  "level": "intermediate",
+  "jlpt": "N3",
+  "summary": "도둑 두목과 갓 들어온 부하 넷이 꽃이 핀 평화로운 마을 하나노키무라에 숨어든다. 마을을 살피던 두목이 한 아이에게 송아지를 맡게 되면서 벌어지는 이야기."
+ },
+ {
+  "id": "aozora-akairousokutoningyo",
+  "card": "https://www.aozora.gr.jp/cards/001475/card54372.html",
+  "title": "赤い蝋燭と人魚",
+  "subtitle": "빨간 양초와 인어",
+  "author": "小川未明",
+  "level": "intermediate",
+  "jlpt": "N3",
+  "summary": "북쪽 바다의 인어는 아기만은 사람 세상에서 행복하게 자라기를 바라며 바닷가 신사 아래에 아기를 두고 간다. 양초 가게 노부부가 그 아이를 데려다 기르는 이야기."
+ },
+ {
+  "id": "aozora-nobara",
+  "card": "https://www.aozora.gr.jp/cards/001475/card51034.html",
+  "title": "野ばら",
+  "subtitle": "들장미",
+  "author": "小川未明",
+  "level": "intermediate",
+  "jlpt": "N3",
+  "summary": "큰 나라와 작은 나라의 국경을 지키는 늙은 병사와 젊은 병사는 장기를 두며 사이좋게 지낸다. 국경의 들장미 곁에서 이어지던 두 사람의 우정을 그린 짧은 동화."
+ },
+ {
+  "id": "aozora-momotaro",
+  "card": "https://www.aozora.gr.jp/cards/000329/card18376.html",
+  "title": "桃太郎",
+  "subtitle": "모모타로",
+  "author": "楠山正雄",
+  "level": "intermediate",
+  "jlpt": "N3",
+  "summary": "강에서 떠내려온 커다란 복숭아에서 태어난 모모타로가 개, 원숭이, 꿩을 데리고 도깨비섬으로 떠난다. 줄거리를 알고 있는 옛이야기라 편하게 읽을 수 있다."
+ },
+ {
+  "id": "aozora-urashimataro",
+  "card": "https://www.aozora.gr.jp/cards/000329/card3390.html",
+  "title": "浦島太郎",
+  "subtitle": "우라시마 타로",
+  "author": "楠山正雄",
+  "level": "intermediate",
+  "jlpt": "N3",
+  "summary": "아이들에게 괴롭힘당하던 거북을 구해 준 어부 우라시마 타로는 거북의 등을 타고 바닷속 용궁에 간다. 일본의 대표 옛이야기."
+ },
+ {
+  "id": "aozora-issunboshi",
+  "card": "https://www.aozora.gr.jp/cards/000329/card43457.html",
+  "title": "一寸法師",
+  "subtitle": "잇슨보시",
+  "author": "楠山正雄",
+  "level": "intermediate",
+  "jlpt": "N3",
+  "summary": "엄지손가락만 한 키로 태어난 잇슨보시는 바늘 칼과 밥그릇 배를 가지고 교토로 길을 떠난다. 작은 몸으로 큰 꿈을 좇는 옛이야기."
+ },
+ {
+  "id": "aozora-kachikachiyama",
+  "card": "https://www.aozora.gr.jp/cards/000329/card18377.html",
+  "title": "かちかち山",
+  "subtitle": "딱딱산",
+  "author": "楠山正雄",
+  "level": "intermediate",
+  "jlpt": "N3",
+  "summary": "밭을 망치고 할머니까지 해친 너구리에게 토끼가 할아버지 대신 꾀를 내어 앙갚음하는 옛이야기. 의성어와 대화가 많아 소리 내어 읽기 좋다."
+ },
+ {
+  "id": "aozora-toshishun",
+  "card": "https://www.aozora.gr.jp/cards/000879/card43015.html",
+  "title": "杜子春",
+  "subtitle": "두자춘",
+  "author": "芥川龍之介",
+  "level": "intermediate",
+  "jlpt": "N3~N2",
+  "summary": "재산을 다 써 버린 당나라 청년 두자춘은 낙양 성문 아래에서 이상한 노인을 만난다. 부자와 가난뱅이를 오가던 그가 신선이 되고 싶어 하는 이야기."
+ },
+ {
+  "id": "aozora-torokko",
+  "card": "https://www.aozora.gr.jp/cards/000879/card43016.html",
+  "title": "トロッコ",
+  "subtitle": "토롯코",
+  "author": "芥川龍之介",
+  "level": "intermediate",
+  "jlpt": "N3~N2",
+  "summary": "여덟 살 료헤이는 마을 철도 공사장의 토롯코(광차)를 밀어 보고 싶어 인부들을 따라나선다. 아이의 설렘과 불안을 그린 짧은 단편."
+ },
+ {
+  "id": "aozora-shiro",
+  "card": "https://www.aozora.gr.jp/cards/000879/card149.html",
+  "title": "白",
+  "subtitle": "흰둥이",
+  "author": "芥川龍之介",
+  "level": "intermediate",
+  "jlpt": "N3~N2",
+  "summary": "흰 개 시로는 이웃집 개가 개장수에게 잡혀가는 것을 보고도 겁이 나 도망친다. 집에 돌아오자 몸이 새까맣게 변해 있어 주인도 알아보지 못하는 이야기."
+ },
+ {
+  "id": "aozora-hitofusanobudo",
+  "card": "https://www.aozora.gr.jp/cards/000025/card211.html",
+  "title": "一房の葡萄",
+  "subtitle": "포도 한 송이",
+  "author": "有島武郎",
+  "level": "intermediate",
+  "jlpt": "N3",
+  "summary": "요코하마의 서양인 학교에 다니는 '나'는 친구가 가진 서양 물감이 갖고 싶어 견딜 수 없다. 어린 시절의 작은 잘못과 선생님의 따뜻한 마음을 그린 단편."
+ },
+ {
   "id": "aozora-rashomon",
   "card": "https://www.aozora.gr.jp/cards/000879/card127.html",
   "title": "羅生門",
@@ -58,5 +228,225 @@
   "level": "advanced",
   "jlpt": "N1",
   "summary": "「こんな夢を見た」로 시작하는 열 개의 짧은 꿈 이야기. 밤마다 한 꿈씩 나눠 읽기 좋다."
+ },
+ {
+  "id": "aozora-botchan",
+  "card": "https://www.aozora.gr.jp/cards/000148/card752.html",
+  "title": "坊っちゃん",
+  "subtitle": "도련님",
+  "author": "夏目漱石",
+  "level": "advanced",
+  "jlpt": "N2~N1",
+  "summary": "앞뒤 가리지 않는 도쿄 토박이 '도련님'이 시코쿠의 중학교 수학 교사로 부임한다. 학생들의 장난과 교사들의 다툼 속에서 벌어지는 소동을 경쾌하게 그린 장편."
+ },
+ {
+  "id": "aozora-kokoro",
+  "card": "https://www.aozora.gr.jp/cards/000148/card773.html",
+  "title": "こころ",
+  "subtitle": "마음",
+  "author": "夏目漱石",
+  "level": "advanced",
+  "jlpt": "N1",
+  "summary": "가마쿠라 바닷가에서 만난 '선생님'에게 끌린 대학생 '나'는 그의 집을 자주 드나들게 된다. 선생님이 마음속에 감춰 온 과거를 따라가는 장편."
+ },
+ {
+  "id": "aozora-kusamakura",
+  "card": "https://www.aozora.gr.jp/cards/000148/card776.html",
+  "title": "草枕",
+  "subtitle": "풀베개",
+  "author": "夏目漱石",
+  "level": "advanced",
+  "jlpt": "N1",
+  "summary": "「山路を登りながら、こう考えた。」로 시작하는 소설로, 한 화가가 속세를 떠나 산속 온천 마을을 찾는다. 예술과 인생에 관한 생각이 아름다운 문장으로 이어진다."
+ },
+ {
+  "id": "aozora-sangetsuki",
+  "card": "https://www.aozora.gr.jp/cards/000119/card624.html",
+  "title": "山月記",
+  "subtitle": "산월기",
+  "author": "中島敦",
+  "level": "advanced",
+  "jlpt": "N1",
+  "summary": "시인으로 이름을 남기려던 당나라의 이징은 꿈을 이루지 못한 채 어느 날 밤 사라져 버린다. 이듬해 옛 친구 원참이 산길에서 그를 다시 만나는 이야기."
+ },
+ {
+  "id": "aozora-meijinden",
+  "card": "https://www.aozora.gr.jp/cards/000119/card621.html",
+  "title": "名人伝",
+  "subtitle": "명인전",
+  "author": "中島敦",
+  "level": "advanced",
+  "jlpt": "N1",
+  "summary": "천하제일의 활 명인이 되기로 마음먹은 조나라의 기창이 스승을 찾아 수련을 거듭하는 이야기. 짧지만 한문 투 표현이 많아 고급 독해 연습에 알맞다."
+ },
+ {
+  "id": "aozora-takasebune",
+  "card": "https://www.aozora.gr.jp/cards/000129/card45245.html",
+  "title": "高瀬舟",
+  "subtitle": "다카세부네",
+  "author": "森鴎外",
+  "level": "advanced",
+  "jlpt": "N1",
+  "summary": "교토의 죄인을 오사카로 실어 나르는 배 다카세부네에서 호송 관리 쇼베에는 이상하게 편안한 얼굴의 죄인 기스케를 만난다. 그가 털어놓는 사연을 통해 삶과 죽음을 묻는 단편."
+ },
+ {
+  "id": "aozora-sanshodayu",
+  "card": "https://www.aozora.gr.jp/cards/000129/card689.html",
+  "title": "山椒大夫",
+  "subtitle": "산쇼다유",
+  "author": "森鴎外",
+  "level": "advanced",
+  "jlpt": "N1",
+  "summary": "아버지를 찾아 길을 떠난 어머니와 안주, 즈시오 남매는 인신매매꾼에게 속아 뿔뿔이 흩어진다. 산쇼다유의 집에 팔려 가 고된 일을 하는 남매의 이야기."
+ },
+ {
+  "id": "aozora-remon",
+  "card": "https://www.aozora.gr.jp/cards/000074/card424.html",
+  "title": "檸檬",
+  "subtitle": "레몬",
+  "author": "梶井基次郎",
+  "level": "advanced",
+  "jlpt": "N1",
+  "summary": "까닭 모를 불안에 짓눌려 교토 거리를 헤매던 '나'는 과일 가게에서 레몬 하나를 산다. 짧은 글 안에 감각적인 묘사가 가득한 단편."
+ },
+ {
+  "id": "aozora-sakuranokinoshitaniwa",
+  "card": "https://www.aozora.gr.jp/cards/000074/card427.html",
+  "title": "桜の樹の下には",
+  "subtitle": "벚나무 아래에는",
+  "author": "梶井基次郎",
+  "level": "advanced",
+  "jlpt": "N1",
+  "summary": "만개한 벚꽃의 아름다움 앞에서 오히려 불안을 느끼는 '나'의 독백. 강렬한 첫 문장으로 유명한 아주 짧은 산문."
+ },
+ {
+  "id": "aozora-sakuranomorinomankainoshita",
+  "card": "https://www.aozora.gr.jp/cards/001095/card42618.html",
+  "title": "桜の森の満開の下",
+  "subtitle": "벚꽃 만개한 숲 아래",
+  "author": "坂口安吾",
+  "level": "advanced",
+  "jlpt": "N2~N1",
+  "summary": "스즈카 고개의 산적은 여행자를 습격해 아름다운 여자를 새 아내로 삼는다. 만개한 벚꽃 숲을 까닭 없이 두려워하는 산적과 그 여자의 기묘한 이야기."
+ },
+ {
+  "id": "aozora-darakuron",
+  "card": "https://www.aozora.gr.jp/cards/001095/card42620.html",
+  "title": "堕落論",
+  "subtitle": "타락론",
+  "author": "坂口安吾",
+  "level": "advanced",
+  "jlpt": "N1",
+  "summary": "패전 직후의 일본에서 사카구치 안고가 인간과 도덕, 「堕落」의 의미를 거침없이 논한 평론. 소설이 아닌 논설문을 읽어 보고 싶을 때 좋다."
+ },
+ {
+  "id": "aozora-ningenisu",
+  "card": "https://www.aozora.gr.jp/cards/001779/card56648.html",
+  "title": "人間椅子",
+  "subtitle": "인간 의자",
+  "author": "江戸川乱歩",
+  "level": "advanced",
+  "jlpt": "N2~N1",
+  "summary": "여성 작가 요시코 앞으로 낯선 사람이 보낸 두툼한 원고가 도착한다. 편지 속 가구 장인의 기묘한 고백을 따라가는 에도가와 란포의 단편."
+ },
+ {
+  "id": "aozora-shinrishiken",
+  "card": "https://www.aozora.gr.jp/cards/001779/card56646.html",
+  "title": "心理試験",
+  "subtitle": "심리 시험",
+  "author": "江戸川乱歩",
+  "level": "advanced",
+  "jlpt": "N2~N1",
+  "summary": "가난한 고학생 후키야는 돈을 노리고 범죄를 저지른 뒤, 다가올 심리 시험에 대비해 빈틈없이 준비한다. 명탐정 아케치 고고로가 등장하는 추리 단편."
+ },
+ {
+  "id": "aozora-dzakanosatsujinjiken",
+  "card": "https://www.aozora.gr.jp/cards/001779/card56650.html",
+  "title": "Ｄ坂の殺人事件",
+  "subtitle": "D언덕의 살인 사건",
+  "author": "江戸川乱歩",
+  "level": "advanced",
+  "jlpt": "N2~N1",
+  "summary": "D언덕의 헌책방에서 일어난 살인 사건을 맞은편 찻집에 있던 '나'와 괴짜 청년 아케치 고고로가 추리한다. 명탐정 아케치가 처음 등장하는 작품."
+ },
+ {
+  "id": "aozora-ningenshikkaku",
+  "card": "https://www.aozora.gr.jp/cards/000035/card301.html",
+  "title": "人間失格",
+  "subtitle": "인간 실격",
+  "author": "太宰治",
+  "level": "advanced",
+  "jlpt": "N2~N1",
+  "summary": "「恥の多い生涯を送って来ました。」로 시작하는 요조의 수기. 사람들 앞에서 광대를 연기하며 살아온 한 남자의 고백을 그린 다자이 오사무의 대표작."
+ },
+ {
+  "id": "aozora-shayo",
+  "card": "https://www.aozora.gr.jp/cards/000035/card1565.html",
+  "title": "斜陽",
+  "subtitle": "사양",
+  "author": "太宰治",
+  "level": "advanced",
+  "jlpt": "N2~N1",
+  "summary": "패전 뒤 몰락한 귀족 집안의 딸 가즈코는 어머니와 함께 도쿄를 떠나 이즈의 산장으로 옮겨 간다. 무너져 가는 시대 속에서 새로운 삶을 찾으려는 여성의 이야기."
+ },
+ {
+  "id": "aozora-hana",
+  "card": "https://www.aozora.gr.jp/cards/000879/card42.html",
+  "title": "鼻",
+  "subtitle": "코",
+  "author": "芥川龍之介",
+  "level": "advanced",
+  "jlpt": "N2~N1",
+  "summary": "턱 밑까지 늘어진 긴 코 때문에 남몰래 괴로워하는 승려 젠치 나이구가 코를 짧게 만드는 방법을 시도한다. 사람의 속마음을 날카롭게 그린 아쿠타가와의 초기 단편."
+ },
+ {
+  "id": "aozora-yabunonaka",
+  "card": "https://www.aozora.gr.jp/cards/000879/card179.html",
+  "title": "藪の中",
+  "subtitle": "덤불 속",
+  "author": "芥川龍之介",
+  "level": "advanced",
+  "jlpt": "N2~N1",
+  "summary": "덤불 속에서 발견된 한 남자의 시체를 두고 나무꾼, 승려, 도적, 아내 등이 저마다 다른 증언을 한다. 영화 「라쇼몬」의 원작이 된 단편."
+ },
+ {
+  "id": "aozora-kappa",
+  "card": "https://www.aozora.gr.jp/cards/000879/card69.html",
+  "title": "河童",
+  "subtitle": "갓파",
+  "author": "芥川龍之介",
+  "level": "advanced",
+  "jlpt": "N1",
+  "summary": "정신병원의 한 환자가 들려주는 이야기. 산에서 갓파를 쫓다가 갓파의 나라에 떨어진 그는 인간 사회와 거꾸로 된 그곳의 풍습을 겪는다."
+ },
+ {
+  "id": "aozora-kazetachinu",
+  "card": "https://www.aozora.gr.jp/cards/001030/card4803.html",
+  "title": "風立ちぬ",
+  "subtitle": "바람이 분다",
+  "author": "堀辰雄",
+  "level": "advanced",
+  "jlpt": "N1",
+  "summary": "병든 약혼녀 세쓰코와 함께 고원의 요양소에서 지내는 '나'의 나날을 그린 소설. 「風立ちぬ、いざ生きめやも」라는 구절로 유명하다."
+ },
+ {
+  "id": "aozora-mikan",
+  "card": "https://www.aozora.gr.jp/cards/000879/card43017.html",
+  "title": "蜜柑",
+  "subtitle": "귤",
+  "author": "芥川龍之介",
+  "level": "advanced",
+  "jlpt": "N2~N1",
+  "summary": "지친 마음으로 요코스카선 열차에 오른 '나'는 맞은편에 앉은 시골 소녀가 자꾸 거슬린다. 기차가 터널을 지나는 사이 벌어진 작은 일을 그린 짧은 단편."
+ },
+ {
+  "id": "aozora-kagakushatoatama",
+  "card": "https://www.aozora.gr.jp/cards/000042/card2359.html",
+  "title": "科学者とあたま",
+  "subtitle": "과학자와 머리",
+  "author": "寺田寅彦",
+  "level": "advanced",
+  "jlpt": "N2~N1",
+  "summary": "과학자는 머리가 좋아야 하지만 동시에 머리가 나빠야 한다는 역설로 시작하는 물리학자 데라다 도라히코의 수필. 과학을 대하는 태도를 쉬운 비유로 풀어 쓴 짧은 글."
  }
 ]
