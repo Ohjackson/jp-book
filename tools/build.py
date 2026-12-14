@@ -148,15 +148,43 @@ def accent_text(match: re.Match) -> str:
     return ACCENT.sub(combine, match.group(1))
 
 
+LONG_SENTENCE = 200  # 이보다 긴 문장은 「」 대사 안의 「。！？」에서도 나눈다
+
+
+def split_long_quote(sentence: str) -> list[str]:
+    """200자를 넘는 문장만, 가장 바깥 「」(『』) 대사 안의 문장 끝에서 나눈다.
+    앱은 문장 단위로 듣기·읽던 위치·낱말 카드 예문을 다뤄서, 수천 자짜리 대사 한 덩어리는 쓰기 어렵다.
+    여는 따옴표는 첫 조각에, 닫는 따옴표와 「と言った」 같은 꼬리는 마지막 조각에 남는다. 짧은 대사는 그대로 둔다."""
+    if len(sentence) <= LONG_SENTENCE:
+        return [sentence]
+    pieces, current, depth = [], "", 0
+    for i, ch in enumerate(sentence):
+        current += ch
+        if ch in "「『":
+            depth += 1
+        elif ch in "」』":
+            depth = max(depth - 1, 0)
+        elif ch in "。！？!?" and depth == 1:
+            rest = sentence[i + 1:]
+            # 바로 닫는 따옴표가 오면 대사의 끝이라 나누지 않는다 (닫는 따옴표와 함께 둔다).
+            if rest and rest[0] not in "」』。！？!?…―":
+                pieces.append(current)
+                current = ""
+    if current:
+        pieces.append(current)
+    return [p for p in pieces if p.strip()]
+
+
 def aozora_sentences(paragraph: str) -> list:
-    """문장으로 나누고, 따옴표가 여러 줄에 걸쳐 「」」나 「！」만 남은 조각은 앞 문장에 붙인다."""
+    """문장으로 나누고, 따옴표가 여러 줄에 걸쳐 「」」나 「！」만 남은 조각은 앞 문장에 붙인다.
+    200자를 넘는 대사는 대사 안의 문장 끝에서 더 나눈다 (`split_long_quote`)."""
     result = []
     for sentence in split_sentences(paragraph):
         if result and not sentence.strip("」』）)。！？!?…―"):
             result[-1] += sentence
         else:
             result.append(sentence)
-    return [{"text": s} for s in result]
+    return [{"text": piece} for s in result for piece in split_long_quote(s)]
 
 
 def aozora_chapters(text: str, title: str) -> list:
